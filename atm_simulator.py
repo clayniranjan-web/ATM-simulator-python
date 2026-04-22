@@ -8,7 +8,7 @@ def check_balance():
 
 
 def deposit():
-    """Validate the deposit & returns the New balance after adding the deposit amount"""
+    """Validates deposit amount and updates balance"""
     global balance
     deposit_amount = float(input("Enter deposit amount:"))
     if deposit_amount > 0:
@@ -20,9 +20,9 @@ def deposit():
 
 
 def withdraw():
-    """Checks left amount after withdrawl"""
+    """Checks left amount after withdrawal"""
     global balance
-    withdraw_amount = int(input("Enter withdrawal amount:"))
+    withdraw_amount = float(input("Enter withdrawal amount:"))
     if withdraw_amount > 0 and withdraw_amount <= balance:
         balance -= withdraw_amount
         print(f'🪙Left balance: {balance}')
