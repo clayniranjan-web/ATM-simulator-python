@@ -36,3 +36,11 @@ Pick an option by typing 1, 2, 3, or 4.
 - Starting balance is set to ₹1000
 - Withdrawals are rejected if amount exceeds current balance
 - Negative or zero inputs are treated as invalid
+
+## 👤 Author
+
+Clay Niranjan
+
+- 💼 LinkedIn: https://www.linkedin.com/in/clay-niranjan-b4587b31b/
+- 📧 Email: clayniranjan@gmail.com
+- 🐙 GitHub: https://github.com/clayniranjan-web
